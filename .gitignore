@@ -1,0 +1,27 @@
+# --- Python (Fichiers temporaires) ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# --- Environnements Virtuels ---
+venv/
+env/
+.env
+
+# --- Streamlit (Configuration locale) ---
+.streamlit/
+
+# --- Base de données et Logs ---
+*.log
+*.sqlite
+# Note: On NE PAS ignore database_setup.sql car c'est votre structure SQL
+
+# --- Dossiers d'outils (Si vous utilisez VS Code) ---
+.vscode/
+.idea/
+
+# --- Système (Fichiers inutiles Windows/Mac) ---
+.DS_Store
+Thumbs.db
